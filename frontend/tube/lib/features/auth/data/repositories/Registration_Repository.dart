@@ -13,6 +13,7 @@ class RegistrationRepository {
 
   // this is the function responsible for user registration
   Future<RegisteredUser> register({
+    
     required String fullName,
     required String email,
     required String userName,
